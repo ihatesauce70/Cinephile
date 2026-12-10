@@ -1,0 +1,65 @@
+body {
+  background-color: #0d0d0d;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+  max-width: 700px;
+  margin: auto;
+}
+
+h1 {
+  font-family: Monoton, Impact;
+  font-weight: normal;
+  font-size: 60px;
+  color: hotpink;
+  text-shadow: 0 0 20px hotpink;
+}
+
+h2 {
+  color: cyan;
+}
+
+a {
+  color: cyan;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+a:hover {
+  color: hotpink;
+}
+
+img {
+  width: 150px;
+  margin: 5px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px hotpink;
+}
+
+button {
+  background-color: hotpink;
+  color: white;
+  font-size: 20px;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: cyan;
+  color: black;
+}
+
+.film {
+  display: inline-block;
+  width: 180px;
+  vertical-align: top;
+}
+
+footer {
+  color: gray;
+  margin-top: 40px;
+  padding: 15px;
+  border-top: 1px solid #333;
+}
